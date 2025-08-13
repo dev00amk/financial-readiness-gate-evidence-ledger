@@ -1,0 +1,54 @@
+{
+  "name": "financial-readiness-gate-evidence-ledger",
+  "version": "1.0.0",
+  "description": "Enterprise-Grade Monorepo - Financial Readiness Gate & Evidence Ledger system with safety-by-design, deterministic rules, jurisdiction modules, evidence ledger with provenance, behavior scoring, and counsel-ready exports",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.15.6",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "type-check": "turbo run type-check",
+    "test": "turbo run test",
+    "test:e2e": "turbo run test:e2e",
+    "db:generate": "turbo run db:generate",
+    "db:push": "turbo run db:push",
+    "db:migrate": "turbo run db:migrate",
+    "db:seed": "turbo run db:seed",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "postinstall": "pnpm build"
+  },
+  "devDependencies": {
+    "@turbo/gen": "^1.12.4",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "turbo": "^1.12.4",
+    "typescript": "^5.3.3"
+  },
+  "keywords": [
+    "financial-readiness",
+    "evidence-ledger",
+    "behavior-scoring",
+    "jurisdiction-modules",
+    "safety-by-design",
+    "monorepo",
+    "nextjs",
+    "nestjs",
+    "typescript"
+  ],
+  "license": "MIT",
+  "author": "dev00amk",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dev00amk/financial-readiness-gate-evidence-ledger.git"
+  }
+}
