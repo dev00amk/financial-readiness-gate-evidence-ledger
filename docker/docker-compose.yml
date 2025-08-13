@@ -1,0 +1,29 @@
+# Docker Compose Configuration
+# TODO: Add services for API and Web applications
+
+version: '3.8'
+
+services:
+  # API service
+  api:
+    # TODO: Configure API service
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.api
+    # TODO: Add environment variables, ports, volumes
+  
+  # Web service
+  web:
+    # TODO: Configure Web service  
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.web
+    # TODO: Add environment variables, ports, volumes
+  
+  # Database service
+  # TODO: Add database configuration
+  
+  # Redis/Cache service
+  # TODO: Add caching configuration
+
+# TODO: Add networks, volumes as needed
