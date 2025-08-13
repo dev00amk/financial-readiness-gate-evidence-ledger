@@ -1,13 +1,14 @@
 # Financial Readiness Gate Evidence Ledger
-
 Safety-first mutual disclosure system: Readiness Gate, Evidence Ledger, Behavior Scoring, Jurisdiction Packs, and counsel-ready exports.
 
 ## Overview
-
 This system provides a secure, privacy-preserving platform for managing disclosure readiness and evidence collection in legal and compliance contexts. The architecture prioritizes safety, privacy, and compliance through metadata-only storage and strict RBAC controls.
 
-## Core Features
+## Resources
 
+- [Perplexity Labs App](https://www.perplexity.ai/apps/12bcb2a7-5493-4c21-b21b-4c84dda91ee6) - Interactive application for exploring financial readiness concepts
+
+## Core Features
 - **Readiness Gate**: Session-based readiness assessment and scoring
 - **Evidence Ledger**: Metadata-only evidence tracking with cryptographic verification
 - **Behavior Scoring**: Risk assessment and behavioral analysis
@@ -16,7 +17,6 @@ This system provides a secure, privacy-preserving platform for managing disclosu
 - **RBAC & Safety Mode**: Role-based access control with safety-first information minimization
 
 ## Acceptance Criteria Checklist
-
 The following criteria must be met for this safety-first mutual disclosure system:
 
 ### Infrastructure & Deployment
@@ -66,12 +66,10 @@ The following criteria must be met for this safety-first mutual disclosure syste
 - [ ] **API Documentation**: OpenAPI specifications complete and current
 
 ## Architecture Decision Records
-
 See `docs/adr/` for key architectural decisions, including:
 - [ADR-0001: Metadata-Only Storage](docs/adr/0001-metadata-only-storage.md) - Core privacy and compliance architecture
 
 ## Development Setup
-
 ```bash
 # Clone repository
 git clone <repository-url>
@@ -91,7 +89,6 @@ pnpm test:e2e
 ```
 
 ## Project Structure
-
 ```
 ├── apps/
 │   ├── api/          # Backend API service
@@ -108,9 +105,7 @@ pnpm test:e2e
 ```
 
 ## Privacy & Compliance
-
 This system implements a **metadata-only** architecture as a fundamental privacy and compliance measure:
-
 - **No Raw Document Storage**: The system never stores actual document content
 - **Cryptographic Verification**: All evidence uses hash-based integrity checking
 - **RBAC Controls**: Strict role-based access control throughout
@@ -118,9 +113,7 @@ This system implements a **metadata-only** architecture as a fundamental privacy
 - **Audit Trail**: Comprehensive logging with request ID tracking
 
 ## License
-
 MIT License - see [LICENSE](LICENSE) file for details.
 
 ## Security
-
 For security vulnerabilities, see [SECURITY.md](SECURITY.md) for reporting procedures and policies.
