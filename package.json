@@ -1,0 +1,33 @@
+{
+  "name": "financial-readiness-gate-evidence-ledger",
+  "version": "1.0.0",
+  "description": "Safety-first mutual disclosure system: Readiness Gate, Evidence Ledger, Behavior Scoring, Jurisdiction Packs, and counsel-ready exports",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "packageManager": "pnpm@8.15.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=8.15.0"
+  },
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "test": "turbo test",
+    "clean": "turbo clean",
+    "db:generate": "cd apps/api && pnpm db:generate",
+    "db:push": "cd apps/api && pnpm db:push",
+    "db:migrate": "cd apps/api && pnpm db:migrate",
+    "db:seed": "cd apps/api && pnpm db:seed",
+    "openapi:generate": "cd apps/api && pnpm openapi:generate"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "turbo": "^1.12.0",
+    "typescript": "^5.3.0"
+  }
+}

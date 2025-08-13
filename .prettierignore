@@ -1,0 +1,31 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Production
+/build
+/dist
+/.next/
+/out/
+
+# Generated files
+*.d.ts
+*.generated.*
+**/.turbo
+
+# Package files
+pnpm-lock.yaml
+*.tsbuildinfo
+
+# Test output
+/test-results/
+/playwright-report/
+/coverage/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
