@@ -1,0 +1,34 @@
+# API Dockerfile
+# TODO: Configure API application container
+
+# Base image
+# TODO: Choose appropriate Node.js, Python, or other runtime base image
+# FROM node:18-alpine
+
+# Working directory
+# WORKDIR /app
+
+# Copy package files
+# TODO: Copy package.json and package-lock.json (for Node.js) or requirements.txt (for Python)
+# COPY apps/api/package*.json ./
+
+# Install dependencies
+# TODO: Install application dependencies
+# RUN npm ci --only=production
+
+# Copy application code
+# TODO: Copy API source code
+# COPY apps/api/ ./
+
+# Expose port
+# TODO: Set appropriate port for API service
+# EXPOSE 3000
+
+# Health check
+# TODO: Add health check endpoint
+# HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
+#   CMD curl -f http://localhost:3000/health || exit 1
+
+# Start command
+# TODO: Define the command to start the API server
+# CMD ["npm", "start"]
