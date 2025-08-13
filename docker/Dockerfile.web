@@ -1,0 +1,38 @@
+# Web Dockerfile
+# TODO: Configure Web frontend application container
+
+# Base image
+# TODO: Choose appropriate Node.js base image for web frontend
+# FROM node:18-alpine
+
+# Working directory
+# WORKDIR /app
+
+# Copy package files
+# TODO: Copy package.json and package-lock.json for web frontend
+# COPY apps/web/package*.json ./
+
+# Install dependencies
+# TODO: Install frontend dependencies
+# RUN npm ci --only=production
+
+# Copy application code
+# TODO: Copy web frontend source code
+# COPY apps/web/ ./
+
+# Build the application
+# TODO: Build the frontend application (if needed)
+# RUN npm run build
+
+# Expose port
+# TODO: Set appropriate port for web frontend service
+# EXPOSE 3001
+
+# Health check
+# TODO: Add health check for web frontend
+# HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
+#   CMD curl -f http://localhost:3001/health || exit 1
+
+# Start command
+# TODO: Define the command to start the web frontend server
+# CMD ["npm", "run", "start"]
