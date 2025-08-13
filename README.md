@@ -20,18 +20,21 @@ This system provides a secure, privacy-preserving platform for managing disclosu
 The following criteria must be met for this safety-first mutual disclosure system:
 
 ### Infrastructure & Deployment
+
 - [ ] **Docker Compose Health**: `docker-compose up` brings all services to healthy state
 - [ ] **Container Orchestration**: All services (API, web, database) start successfully
 - [ ] **Service Discovery**: Internal service communication works correctly
 - [ ] **Health Checks**: All services report healthy status via health endpoints
 
 ### Core Architecture & Data Handling
+
 - [ ] **Metadata-Only Storage**: System stores only evidence metadata, never raw documents
 - [ ] **Cryptographic Hashes**: All evidence references use cryptographic verification
 - [ ] **No Raw Documents**: Absolute guarantee that no raw document content is stored
 - [ ] **Evidence Integrity**: Hash-based verification of evidence authenticity
 
 ### Security & Compliance
+
 - [ ] **RBAC Implementation**: Role-based access control fully implemented and tested
 - [ ] **Safety Mode Enforcement**: Sensitive information minimization active by default
 - [ ] **Rate Limiting**: API rate limiting configured and functional
@@ -39,6 +42,7 @@ The following criteria must be met for this safety-first mutual disclosure syste
 - [ ] **Security Documentation**: SECURITY.md covers vulnerability reporting and policies
 
 ### Testing & Quality Assurance
+
 - [ ] **Playwright Smoke Tests**: Full end-to-end test covering:
   - [ ] User login and authentication
   - [ ] Session creation and management
@@ -50,6 +54,7 @@ The following criteria must be met for this safety-first mutual disclosure syste
 - [ ] **Local Test Execution**: Tests run successfully via pnpm workflows
 
 ### Application Features
+
 - [ ] **Readiness Gate**: Session-based readiness assessment functional
 - [ ] **Evidence Ledger**: Metadata tracking and verification working
 - [ ] **Behavior Scoring**: Risk assessment algorithms implemented
@@ -59,6 +64,7 @@ The following criteria must be met for this safety-first mutual disclosure syste
 - [ ] **API Endpoints**: All documented API endpoints functional and tested
 
 ### Documentation & Governance
+
 - [ ] **Contributing Guidelines**: CONTRIBUTING.md defines development workflow
 - [ ] **Security Policy**: SECURITY.md covers reporting, scope, and compliance stance
 - [ ] **Code Ownership**: CODEOWNERS file assigns module responsibility
@@ -68,6 +74,7 @@ The following criteria must be met for this safety-first mutual disclosure syste
 ## Architecture Decision Records
 
 See `docs/adr/` for key architectural decisions, including:
+
 - [ADR-0001: Metadata-Only Storage](docs/adr/0001-metadata-only-storage.md) - Core privacy and compliance architecture
 
 ## Development Setup
@@ -116,6 +123,10 @@ This system implements a **metadata-only** architecture as a fundamental privacy
 - **RBAC Controls**: Strict role-based access control throughout
 - **Safety Mode**: Default information minimization and redaction
 - **Audit Trail**: Comprehensive logging with request ID tracking
+
+## App link
+
+https://www.perplexity.ai/apps/12bcb2a7-5493-4c21-b21b-4c84dda91ee6
 
 ## License
 
